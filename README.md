@@ -12,11 +12,11 @@ This project helps businesses monitor revenue, profit, sales trends, customer pe
 
 ![Dashboard](Screen_1.png)
 
-## Sales Trend Analysis
+## Country-wise Performance
 
 ![Sales Trend](Screen_2.png)
 
-## Country-wise Performance
+## Sales Trend Analysis
 
 ![Country Analysis](Screen_3.png)
 
